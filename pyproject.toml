@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iban-check"
+version = "0.1.0"
+description = "Check one saved IBAN string for shape, check digits, and remainder 1."
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["iban", "checksum", "mod97", "finance", "validator", "iso13616"]
+
+[project.scripts]
+iban-check = "iban_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/iban-check"
+Issues = "https://github.com/bde-labs/iban-check/issues"
+
+[tool.setuptools]
+packages = ["iban_check"]
